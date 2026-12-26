@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">OverlayUnblock</string>
+    <string name="module_desc">Unblocks overlay windows, obscured touch filtering, and auto-clicker accessibility checks.</string>
+</resources>
